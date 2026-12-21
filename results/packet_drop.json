@@ -1,0 +1,211 @@
+{
+  "dataset": "UCI HAR",
+  "backbone": "spectral_resnet",
+  "drop_rates": {
+    "drop_0pct": {
+      "drop_rate": 0.0,
+      "n_obs": 128,
+      "interp_fft": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.45,
+        "val_f1": 95.49,
+        "test_acc": 94.01,
+        "test_ci95": 0.46,
+        "loso_subj_mean": 93.95,
+        "loso_subj_std": 4.35,
+        "test_f1": 94.09,
+        "n_test": 10299
+      },
+      "irregular_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.23,
+        "val_f1": 96.29,
+        "test_acc": 94.67,
+        "test_ci95": 0.43,
+        "loso_subj_mean": 94.58,
+        "loso_subj_std": 5.18,
+        "test_f1": 94.7,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 0.66,
+        "p_value_vs_fft": 0.004563
+      },
+      "irregular_group_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.06,
+        "val_f1": 96.12,
+        "test_acc": 95.31,
+        "test_ci95": 0.41,
+        "loso_subj_mean": 95.3,
+        "loso_subj_std": 3.79,
+        "test_f1": 95.39,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 1.3,
+        "p_value_vs_fft": 0.0
+      }
+    },
+    "drop_10pct": {
+      "drop_rate": 0.1,
+      "n_obs": 115,
+      "interp_fft": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.34,
+        "val_f1": 95.37,
+        "test_acc": 94.13,
+        "test_ci95": 0.45,
+        "loso_subj_mean": 94.09,
+        "loso_subj_std": 5.19,
+        "test_f1": 94.17,
+        "n_test": 10299
+      },
+      "irregular_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.27,
+        "val_f1": 96.32,
+        "test_acc": 94.76,
+        "test_ci95": 0.43,
+        "loso_subj_mean": 94.7,
+        "loso_subj_std": 5.28,
+        "test_f1": 94.76,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 0.63,
+        "p_value_vs_fft": 0.006306
+      },
+      "irregular_group_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.32,
+        "val_f1": 96.4,
+        "test_acc": 94.58,
+        "test_ci95": 0.44,
+        "loso_subj_mean": 94.53,
+        "loso_subj_std": 5.33,
+        "test_f1": 94.59,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 0.45,
+        "p_value_vs_fft": 0.061461
+      }
+    },
+    "drop_20pct": {
+      "drop_rate": 0.2,
+      "n_obs": 102,
+      "interp_fft": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.22,
+        "val_f1": 95.25,
+        "test_acc": 93.69,
+        "test_ci95": 0.47,
+        "loso_subj_mean": 93.67,
+        "loso_subj_std": 5.46,
+        "test_f1": 93.68,
+        "n_test": 10299
+      },
+      "irregular_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.17,
+        "val_f1": 96.23,
+        "test_acc": 94.83,
+        "test_ci95": 0.43,
+        "loso_subj_mean": 94.73,
+        "loso_subj_std": 5.88,
+        "test_f1": 94.82,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 1.14,
+        "p_value_vs_fft": 3e-06
+      },
+      "irregular_group_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.14,
+        "val_f1": 96.21,
+        "test_acc": 95.28,
+        "test_ci95": 0.41,
+        "loso_subj_mean": 95.28,
+        "loso_subj_std": 4.24,
+        "test_f1": 95.34,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 1.59,
+        "p_value_vs_fft": 0.0
+      }
+    },
+    "drop_30pct": {
+      "drop_rate": 0.3,
+      "n_obs": 90,
+      "interp_fft": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.33,
+        "val_f1": 95.4,
+        "test_acc": 93.66,
+        "test_ci95": 0.47,
+        "loso_subj_mean": 93.66,
+        "loso_subj_std": 5.68,
+        "test_f1": 93.72,
+        "n_test": 10299
+      },
+      "irregular_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.17,
+        "val_f1": 96.22,
+        "test_acc": 94.43,
+        "test_ci95": 0.44,
+        "loso_subj_mean": 94.34,
+        "loso_subj_std": 4.95,
+        "test_f1": 94.42,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 0.77,
+        "p_value_vs_fft": 0.001602
+      },
+      "irregular_group_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 96.12,
+        "val_f1": 96.2,
+        "test_acc": 94.67,
+        "test_ci95": 0.43,
+        "loso_subj_mean": 94.64,
+        "loso_subj_std": 5.91,
+        "test_f1": 94.77,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 1.01,
+        "p_value_vs_fft": 1.2e-05
+      }
+    },
+    "drop_40pct": {
+      "drop_rate": 0.4,
+      "n_obs": 77,
+      "interp_fft": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.21,
+        "val_f1": 95.26,
+        "test_acc": 93.53,
+        "test_ci95": 0.47,
+        "loso_subj_mean": 93.53,
+        "loso_subj_std": 5.92,
+        "test_f1": 93.56,
+        "n_test": 10299
+      },
+      "irregular_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.84,
+        "val_f1": 95.9,
+        "test_acc": 94.08,
+        "test_ci95": 0.46,
+        "loso_subj_mean": 94.01,
+        "loso_subj_std": 4.99,
+        "test_f1": 94.08,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 0.55,
+        "p_value_vs_fft": 0.025711
+      },
+      "irregular_group_irls": {
+        "protocol": "LOSO (30 subjects, 3 val subj/fold ~10%)",
+        "val_acc": 95.76,
+        "val_f1": 95.82,
+        "test_acc": 94.23,
+        "test_ci95": 0.45,
+        "loso_subj_mean": 94.18,
+        "loso_subj_std": 5.48,
+        "test_f1": 94.26,
+        "n_test": 10299,
+        "delta_acc_vs_fft": 0.7,
+        "p_value_vs_fft": 0.003412
+      }
+    }
+  }
+}
